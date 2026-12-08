@@ -4,6 +4,7 @@ import unittest
 from unittest.mock import patch
 from types import SimpleNamespace
 import agente
+from pathlib import Path
 
 class TestAdaptador(unittest.TestCase):
     def test_sem_chave(self):
@@ -38,7 +39,8 @@ class TestInterface(unittest.TestCase):
     def test_interface_sem_chave(self):
         from streamlit.testing.v1 import AppTest
         with patch.dict('os.environ',{'GROQ_API_KEY':''}):
-            at=AppTest.from_file('app.py').run()
+            app_path = Path(__file__).resolve().parents[1] / "app.py"
+            at = AppTest.from_file(str(app_path)).run()
             self.assertFalse(at.exception)
             self.assertTrue(at.warning)
             at.radio[0].set_value('Consulta manual').run()
