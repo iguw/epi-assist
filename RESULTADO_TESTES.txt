@@ -1,0 +1,38 @@
+test_placeholder (test_integracao.TestAdaptador.test_placeholder) ... ok
+test_resposta_em_blocos (test_integracao.TestAdaptador.test_resposta_em_blocos) ... ok
+test_resultado_simulado (test_integracao.TestAdaptador.test_resultado_simulado) ... ok
+test_sem_chave (test_integracao.TestAdaptador.test_sem_chave) ... ok
+test_interface_sem_chave (test_integracao.TestInterface.test_interface_sem_chave) ... skipped 'Streamlit não instalado'
+test_cinco_tools (test_integracao.TestTools.test_cinco_tools) ... skipped 'LangChain não instalado'
+test_atividade (test_regras.TestRegras.test_atividade) ... ok
+test_checklist (test_regras.TestRegras.test_checklist) ... ok
+test_checklist_vazio (test_regras.TestRegras.test_checklist_vazio) ... ok
+test_csv_ausente (test_regras.TestRegras.test_csv_ausente) ... ok
+test_csv_corrompido (test_regras.TestRegras.test_csv_corrompido) ... ok
+test_data_futura (test_regras.TestRegras.test_data_futura) ... ok
+test_data_invalida (test_regras.TestRegras.test_data_invalida) ... ok
+test_epi_desconhecido (test_regras.TestRegras.test_epi_desconhecido) ... ok
+test_estoque (test_regras.TestRegras.test_estoque) ... ok
+test_estoque_arredondamento (test_regras.TestRegras.test_estoque_arredondamento) ... ok
+test_estoque_invalido (test_regras.TestRegras.test_estoque_invalido) ... ok
+test_filtro_epi (test_regras.TestRegras.test_filtro_epi) ... ok
+test_filtro_funcao (test_regras.TestRegras.test_filtro_funcao) ... ok
+test_ranking (test_regras.TestRegras.test_ranking) ... ok
+test_revisao_antes_limite (test_regras.TestRegras.test_revisao_antes_limite) ... ok
+test_revisao_limite (test_regras.TestRegras.test_revisao_limite) ... ok
+test_risco (test_regras.TestRegras.test_risco) ... ok
+test_risco_desconhecido (test_regras.TestRegras.test_risco_desconhecido) ... ok
+test_sem_registro (test_regras.TestRegras.test_sem_registro) ... ok
+test_top_invalido (test_regras.TestRegras.test_top_invalido) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.007s
+
+OK (skipped=2)
+
+Verificações adicionais:
+- Compilação Python: OK.
+- YAML de deploy: leitura sintática OK (não valida publicação).
+- git check-ignore: .env e .streamlit/secrets.toml ignorados; .env.example versionável.
+- Instalação de dependências externas falhou: pip não encontrou distribuição no ambiente.
+- API Groq, interface real e deploy não executados.
